@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0.0",
+	"FriendlyName": "HT Toggle Menu",
+	"Description": "Runtime menu and editor scanner for HT Blueprint Toggle Tool generated animation/save toggles.",
+	"Category": "HT",
+	"CreatedBy": "Codex",
+	"EnabledByDefault": false,
+	"CanContainContent": false,
+	"Modules": [
+		{
+			"Name": "HTToggleMenu",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "HTToggleMenuEditor",
+			"Type": "Editor",
+			"LoadingPhase": "Default"
+		}
+	]
+}
